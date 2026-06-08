@@ -1,0 +1,359 @@
+/* --- Global Reset & Typography --- */
+body, html { 
+    margin: 0; 
+    padding: 0; 
+    font-family: 'Roboto', sans-serif; 
+    /* background: #121211;  */
+    background-color: #f0e1d1;
+    color: black;
+    scroll-behavior: smooth;
+}
+
+/* --- Header & Navigation (The Fix) --- */
+.main-navbar {
+    position: fixed; /* Floats over the image */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    /* Gradient for readability over the sky */
+    background: linear-gradient(to bottom, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.4) 70%, transparent 100%);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between; /* Logo left, Nav right */
+    align-items: flex-start;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.logo-box {
+    background: #fff; /* White shield background */
+    padding: 10px 15px;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    width: 80px; /* Constrains the giant logo */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.logo-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    margin: 25px 0 0 0;
+    padding: 0;
+}
+
+.nav-menu ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    text-transform: uppercase;
+    transition: 0.3s ease;
+}
+
+.nav-menu ul li a:hover {
+    color: #c7a785; /* Bronze Highlight */
+}
+
+/* --- Main Interactive Container --- */
+.interactive-container {
+    position: relative;
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.base-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.svg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* --- The Highlight/Hover Effect --- */
+.hotspot {
+    fill: transparent;
+    stroke: rgba(255, 255, 255, 0.4);
+    stroke-width: 1.5;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.hotspot:hover {
+    fill: rgba(255, 255, 255, 0.2); /* Ghostly white overlay */
+    stroke: #c7a785; /* Bronze border */
+    stroke-width: 3;
+}
+
+/* --- Info Cards & UI Elements --- */
+.info-card {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    background: rgba(26, 26, 24, 0.95);
+    color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 5px solid #c7a785;
+    width: 250px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    z-index: 10;
+}
+
+.info-card h3 {
+    margin: 0 0 10px 0;
+    color: #c7a785;
+    font-size: 18px;
+}
+
+.info-card p {
+    margin: 5px 0;
+    font-size: 13px;
+    color: #ccc;
+}
+
+.breadcrumb-nav {
+    position: absolute;
+    top: 100px; /* Below the fixed header */
+    left: 40px;
+    z-index: 10;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.breadcrumb-nav a {
+    color: #c7a785;
+    text-decoration: none;
+}
+
+/* --- Footer & Instructions --- */
+.main-footer {
+    background: #121211;
+    color: #666;
+    text-align: center;
+    padding: 30px 0;
+    border-top: 1px solid #222;
+    font-size: 12px;
+}
+
+.instruction {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background: rgba(0,0,0,0.7);
+    color: #fff;
+    padding: 10px 0;
+    font-size: 12px;
+    z-index: 5;
+    letter-spacing: 1px;
+}
+
+/* --- Utility Button --- */
+.btn-enquiry {
+    background: #c7a785;
+    color: #000;
+    border: none;
+    padding: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    border-radius: 4px;
+    width: 100%;
+    text-transform: uppercase;
+    transition: background 0.3s;
+}
+
+.btn-enquiry:hover {
+    background: #fff;
+}
+/* This part turns the list into a horizontal row */
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    /* This spreads the items to the far edges */
+    justify-content: space-between; 
+    
+    gap: 25px;
+    margin: 25px 0 0 0;
+    padding: 0;
+}
+.nav-menu{
+    width: 100%;
+}
+
+/* This part puts the logo and nav side-by-side */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+/* This ensures the logo stays small */
+.logo-box {
+    background: #fff;
+    padding: 10px 15px;
+    width: 80px; 
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+
+
+/* Dynamic Floating Info Box */
+.dynamic-info-box {
+    position: absolute;
+    background: #1a1a18;
+    color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #c7a785;
+    z-index: 2000;
+    pointer-events: none; /* Allows mouse to stay on polygon */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    width: 200px;
+}
+
+.dynamic-info-box h3 {
+    margin: 0 0 5px 0;
+    font-size: 16px;
+    color: #c7a785;
+}
+
+.dynamic-info-box p {
+    margin: 2px 0;
+    font-size: 12px;
+    color: #ccc;
+}
+
+/* Ensure polygons have the hover highlight */
+.hotspot {
+    fill: transparent;
+    stroke: rgba(255, 255, 255, 0.5);
+    stroke-width: 1;
+    transition: 0.3s;
+}
+
+.hotspot:hover {
+    fill: rgba(255, 255, 255, 0.2);
+    stroke: #fff;
+    stroke-width: 3;
+}
+.hotspot {
+    fill: transparent;
+    stroke: rgba(255, 255, 255, 0.3); /* Subtle guide line */
+    stroke-width: 1;
+    transition: all 0.2s ease-in-out;
+}
+
+.hotspot:hover {
+    fill: rgba(255, 255, 255, 0.15); /* The "Ghostly" fill */
+    stroke: #ffffff;                /* Bright white border */
+    stroke-width: 3;                /* Thicker border on hover */
+    filter: drop-shadow(0 0 5px rgba(255,255,255,0.5)); /* Adds a slight glow */
+}
+
+/* Styling for the floor plan hotspots */
+.hotspot.unit {
+    fill: transparent;
+    stroke: rgba(199, 167, 133, 0.5);
+    stroke-width: 1;
+    transition: 0.3s;
+}
+
+.hotspot.unit:hover {
+    /* #c7a785 */
+    fill: rgba(199, 167, 133, 0.5); /* White overlay highlight */
+    stroke: #fff;
+    stroke-width: 3.0;
+    /* cursor: crosshair; */
+}
+
+/* Specific Info Box for units */
+.dynamic-info-box {
+    position: absolute;
+    background: #1a1a18;
+    color: #fff;
+    padding: 12px 18px;
+    border-radius: 4px;
+    border-left: 4px solid #c7a785;
+    z-index: 3000;
+    pointer-events: none;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.6);
+    min-width: 150px;
+}
+
+.dynamic-info-box h3 {
+    margin: 0;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.dynamic-info-box p {
+    margin: 4px 0;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* these are regarding floor(multiple flats) */
+/* .image-container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+.image-wrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform: scale(0.90);
+    transform-origin: center center;
+} */
+/* .image-wrapper {
+    position: relative;
+    display: inline-block; 
+    width: 100%;
+    line-height: 0;       
+}
+.base-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.svg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; 
+}
+.hotspot {
+    pointer-events: auto; 
+} */
